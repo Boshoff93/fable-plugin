@@ -16,6 +16,10 @@ Each Fable token grants access to one account and can spend its balance. Keep it
 
 Try “Make a Fable bedtime story about a tiny whale who is afraid of deep water.” Check the brief and token cost before approving. Creation uses your existing Fable balance. If you leave while the book is being made, ask Claude to check the same job in that conversation. Open the finished link while signed in with the same Fable account.
 
+## Review your experience
+
+Adults who used Fable through an assistant can [review Fable on Trustpilot](https://www.trustpilot.com/review/thefableapp.com). You can ask your assistant to draft or translate your feedback, including what could be better. Choose your own rating and submit it yourself. Leave out private story links and names. Reviews are optional and have no effect on your stories or tokens.
+
 [Help](https://thefableapp.com/faq) · [Privacy](https://thefableapp.com/privacy) · [Terms](https://thefableapp.com/terms-of-service)
 
 © Fable. All rights reserved.

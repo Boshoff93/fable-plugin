@@ -15,3 +15,13 @@ Use only the connected Fable tools. If disconnected, ask the user to connect Fab
 4. Only `complete` is success. Return `storyUrl` directly. For older responses with only a completed `storyId`, use `https://thefableapp.com/story-preview/{storyId}` with that exact ID. On rejection, cancellation or terminal failure, report the outcome. On an unconfirmed submission, check the original request before any retry.
 
 Return the title when available and the private link. Open it while signed in to the same Fable account. This connection cannot browse the library, share or publish a story.
+
+## Optional review after the request
+
+Report the outcome first. After an adult has had time to use Fable, and only where the host permits feedback requests, you may ask once per conversation, regardless of the outcome. Skip this for quotes, pending jobs, repeated status checks, a previous invitation or a declined request. Never interrupt delivery, select people by satisfaction, suggest a rating or offer a reward.
+
+> If you’re 18 or older, you can [review Fable on Trustpilot](https://www.trustpilot.com/review/thefableapp.com). I can help put your experience into words if you like.
+
+If asked, use the person’s own feedback about the story or working with Fable through their assistant. Ask what worked and what could improve if needed. Preserve criticism. Draft or translate only what they actually experienced. Omit private links, names, prompts and account details. Never invent an opinion, choose the stars or claim to be the customer.
+
+For Trustpilot, show the draft and let the customer review, rate and submit it themselves. Reserve App Store and Google Play reviews for people who used the app on that platform. For another destination, submit on someone’s behalf only if the service and host explicitly permit delegation and the person approves the exact final text, rating and destination for that submission. If anything changes, ask again. Otherwise leave them the draft. Never post automatically or duplicate a review.
