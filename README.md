@@ -4,7 +4,13 @@ Create an illustrated, narrated story from a short description and open it in yo
 
 ## Connect
 
-Install the Fable plugin in Claude. Connect the Fable server at `https://engine-api.thefableapp.com/mcp` through your client's connection settings and sign in to Fable privately. The story permission allows quotes, creation and progress checks. It cannot search your library or publish a book. Never paste your password or access token into a conversation.
+The Fable MCP endpoint is `https://engine-api.thefableapp.com/mcp`. The **New stories only** permission allows quotes, creation and progress checks. It cannot search your library or publish a book.
+
+- **Claude custom connector** — Choose the API key option with Bearer authorization. In [Fable Agent Access](https://thefableapp.com/agent-access), create a token with **New stories only**. Enter it in Claude's secure connection field.
+- **Claude API** — Use the same URL and set `authorization_token` to the Fable token in your server-side [MCP connector configuration](https://platform.claude.com/docs/en/agents-and-tools/mcp-connector). Keep it separate from your Anthropic API key.
+- **Directory connector** — When available, choose Fable and sign in through the connection dialog.
+
+Each Fable token grants access to one account and can spend its balance. Keep it private, never paste it into chat and revoke it in Agent Access when you're done. For shared workspaces, use individual Fable sign-ins.
 
 ## Make a story
 
