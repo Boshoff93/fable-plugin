@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fable": {
+      "type": "http",
+      "url": "https://engine-api.thefableapp.com/mcp"
+    }
+  }
+}
