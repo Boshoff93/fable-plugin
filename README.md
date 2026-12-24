@@ -1,6 +1,6 @@
 # Fable
 
-Create an illustrated, narrated story from a short description and open it in your Fable account. Choose a language, ask for character dialogue or make it a musical.
+Give Claude a character and a twist. Fable can turn them into an illustrated bedtime book, a narrated adventure, an anime drama with character dialogue, a wordless short or a musical video. Get a free token quote, approve the version you want and open the private link in Fable.
 
 ## Connect
 
@@ -12,13 +12,23 @@ The Fable MCP endpoint is `https://engine-api.thefableapp.com/mcp`. The **New st
 
 Each Fable token grants access to one account and can spend its balance. Keep it private, never paste it into chat and revoke it in Agent Access when you're done. For shared workspaces, use individual Fable sign-ins.
 
+## Try the same idea three ways
+
+> Quote an illustrated bedtime book about a lighthouse that walks inland to find a lost sailor. Use gentle narration. No video.
+
+> Turn that idea into an anime drama. Let the sailor and the lighthouse argue over which of them is lost. Quote only.
+
+> Price a wordless film where a moving beam of light leads the sailor home. Use widescreen, rain and footsteps. Wait for approval.
+
+Video requires an eligible account. Ask explicitly for animation and check its cost first. For a musical video, describe the song and story. The tools do not take uploaded songs.
+
+## From a private story to a release
+
+This plugin keeps stories private. With a separate personal MCP connection, Fable also supports [print drafts and social publishing](https://thefableapp.com/docs/for-agents/README.md). Choose connected YouTube, TikTok, Instagram and Facebook accounts, plus Threads and X where enabled. Approve each post separately.
+
 ## Make a story
 
 Try “Make a Fable bedtime story about a tiny whale who is afraid of deep water.” Check the brief and token cost before approving. Creation uses your existing Fable balance. If you leave while the book is being made, ask Claude to check the same job in that conversation. Open the finished link while signed in with the same Fable account.
-
-## Review your experience
-
-Adults who used Fable through an assistant can [review Fable on Trustpilot](https://www.trustpilot.com/review/thefableapp.com). You can ask your assistant to draft or translate your feedback, including what could be better. Choose your own rating and submit it yourself. Leave out private story links and names. Reviews are optional and have no effect on your stories or tokens.
 
 [Help](https://thefableapp.com/faq) · [Privacy](https://thefableapp.com/privacy) · [Terms](https://thefableapp.com/terms-of-service)
 
